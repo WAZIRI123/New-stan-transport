@@ -3,35 +3,27 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
 
 class Booking extends Model
 {
+    use SoftDeletes;
+
     /**
      * The attributes that are mass assignable.
      *
      * @var array<int, string>
      */
     protected $fillable = [
-        'first_name',
-        'last_name',
+        'car_id',
+        'name',
         'email',
-        'phone',
-        'country',
-        'subscribe_to_newsletter',
-        'destination',
-        'budget',
-        'travel_date_option',
-        'selected_month',
-        'selected_day',
-        'arrival_date',
-        'departure_date',
-        'selected_duration',
-        'traveling_with',
-        'number_of_children',
-        'safari_preferences',
+        'car_name',
+        'pickup_date',
+        'return_date',
+        'total_price',
         'status',
-        'package_id',
-        'package_title',
+        'message',
     ];
 
     /**
@@ -40,8 +32,16 @@ class Booking extends Model
      * @var array<string, string>
      */
     protected $casts = [
-        'subscribe_to_newsletter' => 'boolean',
-        'arrival_date' => 'date',
-        'departure_date' => 'date',
+        'pickup_date' => 'date',
+        'return_date' => 'date',
+        'total_price' => 'decimal:2',
     ];
+
+    /**
+     * Get the car that owns the booking.
+     */
+    public function car()
+    {
+        return $this->belongsTo(Car::class);
+    }
 }

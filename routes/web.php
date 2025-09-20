@@ -6,6 +6,9 @@ use App\Livewire\BookingWizard;
 use App\Models\NewsletterSubscriber;
 use App\Notifications\VerifyNewsletterEmail;
 
+Route::post('/bookings', [\App\Http\Controllers\BookingController::class, 'store'])->name('bookings.store');
+Route::post('/bookings/check-availability', [\App\Http\Controllers\BookingController::class, 'checkAvailability'])->name('bookings.check');
+
 Route::get('/', function () {
     return view('welcome');
 });

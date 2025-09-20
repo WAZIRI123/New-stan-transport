@@ -27,7 +27,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('Crowned-Wild-Africa')
+            ->brandName('Stan Transport')
             ->favicon(asset('favicon.ico'))
             ->colors([
                 'primary' => Color::Amber,
@@ -43,7 +43,6 @@ class AdminPanelProvider extends PanelProvider
                 Pages\Dashboard::class,
             ])
             ->navigationGroups([
-                'Bookings',
                 'Content',
                 'Settings',
             ])
@@ -53,7 +52,6 @@ class AdminPanelProvider extends PanelProvider
             ])
             ->resources([
                 // Add resources that should be in the navigation here
-                \App\Filament\Resources\BookingResource::class,
             ])
             ->middleware([
                 EncryptCookies::class,

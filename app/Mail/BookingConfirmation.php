@@ -29,7 +29,7 @@ class BookingConfirmation extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your Safari Enquiry - ' . config('app.name'),
+            subject: 'Your Booking Confirmation - ' . config('app.name'),
         );
     }
 

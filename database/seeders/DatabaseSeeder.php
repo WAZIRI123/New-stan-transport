@@ -33,6 +33,7 @@ class DatabaseSeeder extends Seeder
             SectionEightSeeder::class,
             SectionSevenSeeder::class,
             SectionNineSeeder::class,
+            CarSeeder::class,
         ]);
     }
 }

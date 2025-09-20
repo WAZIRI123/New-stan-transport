@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Safari Enquiry - {{ config('app.name') }}</title>
+    <title>Your Booking Confirmation - {{ config('app.name') }}</title>
     <style>
         /* Base Styles */
         body {
@@ -100,14 +100,14 @@
         
         <!-- Main Content -->
         <div class="content">
-            <h1>Thank You for Your Safari Enquiry, {{ $booking->first_name }}!</h1>
+            <h1>Thank You for Your Booking, {{ $booking->name }}!</h1>
             
-            <p class="greeting">We have received your travel enquiry and it is currently being processed by our reservations team. Someone will be in touch with you within 24 hours (48 hours if it's the weekend) to discuss how we can help you experience the best of East Africa.</p>
+            <p class="greeting">We have received your booking enquiry and it is currently being processed.</p>
             
-            @if($booking->package_title)
+            @if($booking->car_name)
             <div class="package-details" style="background: #f8f9fa; padding: 15px; border-left: 4px solid #1a5276; margin: 20px 0;">
-                <h3 style="margin-top: 0; color: #1b1c1d;">Package Details</h3>
-                <p style="margin: 5px 0 0 0; font-weight: 500;">{{ $booking->package_title }}</p>
+                <h3 style="margin-top: 0; color: #1b1c1d;">Car Name</h3>
+                <p style="margin: 5px 0 0 0; font-weight: 500;">{{ $booking->car_name }}</p>
             </div>
             @endif
             
@@ -120,12 +120,7 @@
             <p style="color: #1b1c1d;">If you haven't heard from us within 48 hours, please check your spam folder or email us at <a href="mailto:{{ config('mail.from.address') }}" style="color: #1b1c1d;">{{ config('mail.from.address') }}</a>.</p>
             
             <div class="divider"></div>
-            
-            <h2 style="color:#000">While You're Waiting...</h2>
-            
-            <p style="color: #1b1c1d;">For some safari inspiration, check out our popular itineraries:</p>
-            <a href="{{ route('all-packages') }}" class="cta-button">View Itineraries</a>
-            
+       
             <div class="divider"></div>
             
             <h3 style="color: #000;">Our Offices</h3>
@@ -144,8 +139,6 @@
         
         <!-- Footer -->
         <div class="footer">
-            <p>Warm regards from Africa,<br>
-            Your {{ config('app.name') }} Team</p>
             
             <p>
                 <a href="{{ config('app.url') }}" style="color: #000;">{{ config('app.url') }}</a> | 

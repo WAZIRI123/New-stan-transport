@@ -3,109 +3,107 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\BookingResource\Pages;
+use App\Filament\Resources\BookingResource\RelationManagers;
 use App\Models\Booking;
+use Filament\Forms;
+use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Filters\SelectFilter;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class BookingResource extends Resource
 {
     protected static ?string $model = Booking::class;
 
-    protected static ?string $navigationIcon = 'heroicon-o-calendar';
-    protected static ?string $navigationGroup = 'Bookings';
-    protected static ?int $navigationSort = 1;
+    protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+
+    public static function form(Form $form): Form
+    {
+        return $form
+            ->schema([
+                Forms\Components\TextInput::make('car_id')
+                    ->required()
+                    ->numeric(),
+                Forms\Components\TextInput::make('name')
+                    ->required(),
+                Forms\Components\TextInput::make('email')
+                    ->email()
+                    ->required(),
+                Forms\Components\TextInput::make('car_name')
+                    ->required(),
+                Forms\Components\DatePicker::make('pickup_date')
+                    ->required(),
+                Forms\Components\DatePicker::make('return_date')
+                    ->required(),
+                Forms\Components\TextInput::make('total_price')
+                    ->required()
+                    ->numeric(),
+                Forms\Components\Textarea::make('message')
+                    ->columnSpanFull(),
+            ]);
+    }
 
     public static function table(Table $table): Table
     {
         return $table
             ->columns([
-                TextColumn::make('index')
-                    ->label('#')
-                    ->rowIndex(),
-                TextColumn::make('id')
-                    ->searchable()
-                    ->sortable()
-                    ->label('Booking #'),
-                TextColumn::make('first_name')
-                    ->searchable()
-                    ->sortable()
-                    ->label('First Name'),
-                TextColumn::make('last_name')
-                    ->searchable()
-                    ->sortable()
-                    ->label('Last Name'),
-                TextColumn::make('destination')
-                    ->searchable()
+                Tables\Columns\TextColumn::make('car_id')
+                    ->numeric()
                     ->sortable(),
-                TextColumn::make('budget')
-                    ->money('USD')
-                    ->sortable()
-                    ->label('Budget'),
-                TextColumn::make('created_at')
+                Tables\Columns\TextColumn::make('name')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('email')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('car_name')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('pickup_date')
+                    ->date()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('return_date')
+                    ->date()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('total_price')
+                    ->numeric()
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()
-                    ->label('Booked On'),
+                    ->toggleable(isToggledHiddenByDefault: true),
+                Tables\Columns\TextColumn::make('updated_at')
+                    ->dateTime()
+                    ->sortable()
+                    ->toggleable(isToggledHiddenByDefault: true),
+                Tables\Columns\TextColumn::make('deleted_at')
+                    ->dateTime()
+                    ->sortable()
+                    ->toggleable(isToggledHiddenByDefault: true),
             ])
             ->filters([
-                SelectFilter::make('status')
-                    ->options([
-                        'pending' => 'Pending',
-                        'confirmed' => 'Confirmed',
-                        'cancelled' => 'Cancelled',
-                    ]),
-                SelectFilter::make('destination')
-                    ->searchable()
-                    ->multiple(),
+                //
             ])
             ->actions([
-                Tables\Actions\ViewAction::make()
-                    ->icon('heroicon-o-eye')
-                    ->color('primary'),
+    
             ])
-            ->bulkActions([])
-            ->defaultSort('created_at', 'desc')
-            ->emptyStateHeading('No bookings yet')
-            ->emptyStateDescription('Once you have bookings, they will appear here.');
+            ->bulkActions([
+              
+            ]);
     }
 
     public static function getRelations(): array
     {
-        return [];
+        return [
+            //
+        ];
     }
 
     public static function getPages(): array
     {
         return [
             'index' => Pages\ListBookings::route('/'),
-            'view' => Pages\ViewBooking::route('/{record}'),
+            'create' => Pages\CreateBooking::route('/create'),
+            'edit' => Pages\EditBooking::route('/{record}/edit'),
         ];
-    }
-    
-    public static function canCreate(): bool
-    {
-        return false;
-    }
-    
-    public static function canEdit($record): bool
-    {
-        return false;
-    }
-    
-    public static function canDelete($record): bool
-    {
-        return false;
-    }
-
-    public static function getNavigationBadge(): ?string
-    {
-        return static::getModel()::where('status', 'new')->count() ?: null;
-    }
-
-    public static function getNavigationBadgeColor(): ?string
-    {
-        return 'danger';
     }
 }

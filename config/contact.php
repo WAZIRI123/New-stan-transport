@@ -14,23 +14,12 @@ return [
 
     'offices' => [
         'nairobi' => [
-            'name' => 'Nairobi Office',
+            'name' => 'Dar es salaam Office',
             'phone' => '+254 20 232 4904',
             'email' => 'nairobi@stansafaris.com',
-            'address' => 'Nairobi, Kenya'
+            'address' => 'Dar es salaam, Tanzania'
         ],
-        'arusha' => [
-            'name' => 'Arusha Office',
-            'phone' => '+255 736 500 515',
-            'email' => 'arusha@stansafaris.com',
-            'address' => 'Arusha, Tanzania'
-        ],
-        'cape_town' => [
-            'name' => 'Cape Town Office',
-            'phone' => '+27 21 418 0468',
-            'email' => 'capetown@stansafaris.com',
-            'address' => 'Cape Town, South Africa'
-        ]
+       
     ],
 
     'social_media' => [
