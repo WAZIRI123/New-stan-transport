@@ -3,24 +3,24 @@
 @section('content')
     <!-- Hero Section with Page Title -->
     @include('partials.sections.page-hero', [
-        'image' => asset('images/image-used/contact-us.webp'),
+        'image' => asset('images/image-used/car-jeep.png'),
         'title' => 'Contact Us',
         'subtitle' => 'We’ll Get Back Soon'
     ])
 
     <!-- Contact Form Section -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="container mx-auto px-4">
+        <div class="container mx-auto px-0">
             <div class="w-[90%] mx-auto">
                 <div class="grid md:grid-cols-2 gap-12">
                     <!-- Contact Information -->
                     <div>
                         <h2 class="text-4xl font-bold text-gray-800 mb-6">Get in Touch</h2>
-                        <p class="text-lg text-gray-700 mb-8 leading-relaxed">Have questions about our safaris or need help planning your trip? Our team is here to assist you.</p>
+                        <p class="text-lg text-gray-700 mb-8 leading-relaxed">Have questions about our services or need help booking your car? Our team is here to assist you.</p>
                         
                         <div class="space-y-6">
                             <div class="flex items-start">
-                                <div class="flex-shrink-0 bg-amber-600 p-3 rounded-full">
+                                <div class="flex-shrink-0 bg-black p-3 rounded-full">
                                     <i class="fas fa-map-marker-alt text-white text-xl"></i>
                                 </div>
                                 <div class="ml-4">
@@ -31,28 +31,28 @@
                             </div>
                             
                             <div class="flex items-start">
-                                <div class="flex-shrink-0 bg-amber-600 p-3 rounded-full">
+                                <div class="flex-shrink-0 bg-black p-3 rounded-full">
                                     <i class="fas fa-phone-alt text-white text-xl"></i>
                                 </div>
                                 <div class="ml-4">
                                     <h3 class="text-xl font-semibold text-gray-800 mb-2">Call Us</h3>
-                                    <p class="text-gray-700 text-base">+255 780 986 288</p>
+                                    <p class="text-gray-700 text-base">+255 658 861 101</p>
                                 </div>
                             </div>
                             
                             <div class="flex items-start">
-                                <div class="flex-shrink-0 bg-amber-600 p-3 rounded-full">
+                                <div class="flex-shrink-0 bg-black p-3 rounded-full">
                                     <i class="fas fa-envelope text-white text-xl"></i>
                                 </div>
                                 <div class="ml-4">
                                     <h3 class="text-xl font-semibold text-gray-800 mb-2">Email Us</h3>
-                                    <p class="text-gray-700 text-base">info@crownedwildafrica.com</p>
-                                    <p class="text-gray-700 text-base">safari@crownedwildafrica.com </p>
+                                    <p class="text-gray-700 text-base">info@stansafris.com</p>
+                                    <p class="text-gray-700 text-base">safari@stansafris.com </p>
                                 </div>
                             </div>
                             
                             <div class="flex items-start">
-                                <div class="flex-shrink-0 bg-amber-600 p-3 rounded-full">
+                                <div class="flex-shrink-0 bg-black p-3 rounded-full">
                                     <i class="fas fa-clock text-white text-xl"></i>
                                 </div>
                                 <div class="ml-4">
@@ -155,7 +155,7 @@
                             
                             <div class="pt-2">
                                 <button type="submit" 
-                                    class="w-full bg-amber-600 text-white font-semibold py-3 px-6 rounded-md hover:bg-amber-600 transition duration-300">
+                                    class="w-full bg-black text-white font-semibold py-3 px-6 rounded-md hover:bg-black transition duration-300">
                                     Send Message
                                 </button>
                             </div>
@@ -254,7 +254,7 @@
             --tw-ring-color: rgba(245, 158, 11, var(--tw-ring-opacity));
         }
         
-        .hover\:bg-amber-600:hover {
+        .hover\:bg-black:hover {
             --tw-bg-opacity: 1;
             background-color: rgba(217, 119, 6, var(--tw-bg-opacity));
         }

@@ -13,6 +13,19 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/services', function () {
+    return view('services');
+})->name('services');
+
+Route::get('/cars', function () {
+    return view('cars');
+})->name('cars');
+
+// FAQs Page
+Route::get('/faqs', function () {
+    return view('FAQs');
+})->name('faqs');
+
 // About Us Page
 Route::get('/about', function () {
     return view('about');

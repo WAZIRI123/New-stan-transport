@@ -14,13 +14,13 @@ class CarSeeder extends Seeder
     {
         // rav4
         \App\Models\Car::create([
-            'name' => 'Toyota Rav4',
-            'slug' => 'toyota-rav4',
-            'image' => 'images/cars/ravfor30-removebg-preview.png',
+            'name' => 'Safari jeep',
+            'slug' => 'safari-jeep',
+            'image' => 'images/cars/safari.png',
             'price' => '30',
             'description' => 'A compact and fuel-efficient car for city driving, designed for easy parking, smooth handling, and lower running costs.',
-            'passenger' => '2',
-            'doors' => '2',
+            'passenger' => '8',
+            'doors' => '4',
         ]);
 
         //prado

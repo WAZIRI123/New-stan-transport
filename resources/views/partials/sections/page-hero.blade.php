@@ -6,7 +6,7 @@
     <div class="hero-background">
         <img 
             src="{{ $image }}"
-            alt="A herd of Elephants drinking water in Serengeti African Safaris - Tanzania"
+            alt="stan limited"
             class="hero-bg-image"
             loading="eager"
         >
@@ -22,6 +22,8 @@
         width: 100%;
         height: 100%;
         background-color: rgba(0, 0, 0, 0.35); /* Adjust opacity as needed */
+        z-index: 1;
+        pointer-events: none;
     }
 
     </style>
@@ -35,7 +37,9 @@
     letter-spacing: 0.01em;">
                 <div class="title-wrapper" >
                     <div class="title-line" style="display: inline-block; transform: translateY(0%); animation: slideUp 0.8s ease-out 0.3s forwards;">
-                        {{ $title ?? 'The Essence of Untamed' }}
+                        {{ $title ?? 'Our Services' }}
+                        <br>
+                       <p class="text-gray-300 mt-6 leading-[25px] max-w-xl mx-auto text-[17px] px-4"> {{ $subtitle ?? 'The Essence of Untamed' }}</p>
                     </div>
                 </div>
             </h1>
@@ -344,7 +348,7 @@
             overflow: hidden;
             color: white;
             text-align: center;
-            padding: 0 1.5rem;
+            padding: 0 0.5rem;
             margin: 0;
             box-sizing: border-box;
         }
@@ -369,7 +373,8 @@
             left: 0;
             width: 100%;
             height: 100%;
-            z-index: 1;
+            z-index: 0;
+            
             overflow: hidden;
         }
         
@@ -560,7 +565,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            z-index: 1;
+            z-index: 0;
             overflow: hidden;
         }
             .title-line.accent {

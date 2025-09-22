@@ -43,6 +43,7 @@
         </main>
     </div>
     @livewireScripts
+  @include('partials.sections.get-in-touch')
   @include('components.footer')
 
 </body>

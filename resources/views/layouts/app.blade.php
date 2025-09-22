@@ -94,7 +94,7 @@
                 @yield('content')
         </main>
     </div>
-
+    @include('partials.sections.get-in-touch')
     @include('components.footer')
     @stack('scripts')
     @livewireScripts

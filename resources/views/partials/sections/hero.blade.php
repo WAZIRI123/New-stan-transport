@@ -27,11 +27,11 @@
         Starting from  $45 /Day
         </p>
         <div class="flex sm:flex-row gap-4">
-            <a href="{{ route('book-now') }}" class="inline-block bg-white text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors text-sm text-center">
-                Rent Now
+            <a href="{{route('contact')}}" class="inline-block bg-white text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors text-sm text-center">
+                Contact Us
             </a>
-            <a href="{{ route('all-packages') }}" class="inline-block bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-medium hover:bg-white/10 transition-colors outline-double outline-1 outline-gray-300 text-sm text-center">
-                View Details
+            <a href="{{ route('cars') }}" class="inline-block bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-medium hover:bg-white/10 transition-colors outline-double outline-1 outline-gray-300 text-sm text-center">
+                View Cars
             </a>
         </div>
     </div>
