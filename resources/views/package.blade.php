@@ -29,8 +29,7 @@
             {{ $package->duration ?? '6 Days' }} | {{ $package->title ?? 'Kilimanjaro Trekking' }}</h2>
             
             <!-- Add the Livewire component here -->
-
-            
+   
        </div>
        <div class="package-image">
            <img src="{{ Storage::url($package->featured_image??'') }}" 
