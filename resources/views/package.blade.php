@@ -162,7 +162,7 @@
                
                <div style="display: flex; flex-wrap: wrap; gap: 2.5rem; justify-content: space-between;">
                    <!-- Inclusions -->
-                   <div class="inclusion-card" style="flex: 1; min-width: 300px; border: 1px solid #e0e0e0; border-radius: 8px; padding: 2rem; background: #F5F5DC; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1); transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                   <div class="inclusion-card" style="flex: 1; min-width: 300px; border: 1px solid #e0e0e0; border-radius: 8px; padding: 2rem; background: #FFF7ED; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1); transition: transform 0.2s ease, box-shadow 0.2s ease;">
                        <h4 style="color: #4d4402; font-size: 1.25rem; margin: 0 0 1.5rem 0; padding-bottom: 0.75rem; border-bottom: 1px solid #f0e6d2; font-weight: 600; line-height: 1.4;">Inclusions</h4>
                        <ul style="list-style: none; padding: 0; margin: 0;">
                         
@@ -197,7 +197,7 @@
                    </div>
                    
                    <!-- Exclusions -->
-                   <div class="exclusion-card" style="flex: 1; min-width: 300px; border: 1px solid #e0e0e0; border-radius: 8px; padding: 2rem; background: #F5F5DC; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); transition: transform 0.2s ease, box-shadow 0.2s ease;">
+                   <div class="exclusion-card" style="flex: 1; min-width: 300px; border: 1px solid #e0e0e0; border-radius: 8px; padding: 2rem; background: #FFF7ED; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); transition: transform 0.2s ease, box-shadow 0.2s ease;">
                        <h4 style="color: #4d4402; font-size: 1.25rem; margin: 0 0 1.5rem 0; padding-bottom: 0.75rem; border-bottom: 1px solid #f0e6d2; font-weight: 600; line-height: 1.4;">Exclusions</h4>
                        <ul style="list-style: none; padding: 0; margin: 0;">
                        @if(isset($package->excluded_items) && is_array($package->excluded_items))
@@ -347,7 +347,7 @@
        }
        
        .package-header {
-           background-color: #F5F5DC;
+           background-color: #FFF7ED;
            padding: 1.25rem 1.5rem;
            display: flex;
            justify-content: space-between;
@@ -393,7 +393,7 @@
        .image-caption {
            text-align: center;
            color: #555;
-           background-color: #F5F5DC;
+           background-color: #FFF7ED;
            font-size: 0.95rem;
            line-height: 1.5;
            padding: 0.5rem 0 0.5rem 0;
@@ -407,7 +407,7 @@
        }
        
        .package-content {
-           background-color: #F5F5DC;
+           background-color: #FFF7ED;
            padding: 1.5rem;
            overflow-y: visible; /* Allow content to expand naturally */
        }

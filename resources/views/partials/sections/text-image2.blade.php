@@ -3,9 +3,9 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
             <!-- Image -->
             <div class="relative aspect-video overflow-hidden rounded-xl bg-muted shadow-lg order-2 md:order-1">
-                <img 
-                    src="{{asset('images/image-used/tembo.webp')}}" 
-                    alt="Beautiful landscape"
+                <img
+                    src="{{asset('images/balloon-safari-scaled.jpg')}}"
+                    alt="Balloon Safari over Serengeti"
                     class="absolute inset-0 w-full h-full object-cover"
                 >
             </div>
@@ -27,8 +27,8 @@
                         <!-- Image 1 -->
                         <div class="group relative overflow-hidden rounded-lg bg-card text-card-foreground shadow-sm hover:shadow-md transition-all duration-300">
                             <div class="aspect-square overflow-hidden">
-                                <img 
-                                    src="{{asset('images/image-used/great-migration.jpg')}}" 
+                                <img
+                                    src="{{asset('images/wildlife-serengeti-national-park.jpg')}}"
                                     alt="Great Migration"
                                     class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                                 >
@@ -42,8 +42,9 @@
                         <!-- Image 2 -->
                         <div class="group relative overflow-hidden rounded-lg bg-card text-card-foreground shadow-sm hover:shadow-md transition-all duration-300">
                             <div class="aspect-square overflow-hidden">
-                                <img 
-                                    src="{{asset('images/image-used/serengeti-safari-tanzania.jpg')}}"
+                                <img
+                                    src="{{asset('images/Maasai-Cultural.jpeg')}}"
+                                    alt="Big Five Safari"
                                     class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                                 >
                                 <!-- Text Overlay -->
@@ -57,9 +58,9 @@
                         <!-- Image 3 -->
                         <div class="group relative overflow-hidden rounded-lg bg-card text-card-foreground shadow-sm hover:shadow-md transition-all duration-300">
                             <div class="aspect-square overflow-hidden">
-                                <img 
-                                    src="{{asset('images/image-used/hot-air-ballon.jpg')}}" 
-                                    alt="Beach Getaway"
+                                <img
+                                    src="{{asset('images/beaches.jpg')}}"
+                                    alt="Zanzibar Beach Getaway"
                                     class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                                 >
                                 <!-- Text Overlay -->

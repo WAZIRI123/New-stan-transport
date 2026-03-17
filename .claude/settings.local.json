@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:preview.themeforest.net)",
+      "WebFetch(domain:developer.developer23developer.developer)",
+      "Bash(php artisan:*)",
+      "Bash(sed:*)",
+      "Bash(where ffmpeg:*)"
+    ]
+  }
+}

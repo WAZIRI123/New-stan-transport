@@ -34,8 +34,8 @@
                                                                     </p>
 
                                                                     <p style="font-weight: 500;" class=" wixui-rich-text__text"><a
-                                                                            href="tel:+255 628 183 052"
-                                                                            class="wixui-rich-text__text">+255754 261 101
+                                                                            href="tel:+255 683 401 243"
+                                                                            class="wixui-rich-text__text">+255 683 401 243
                                                                         </a></p>
 
                                                                     <p style="font-weight: 500;" class=" wixui-rich-text__text">Tour Drive, African Parks,<br

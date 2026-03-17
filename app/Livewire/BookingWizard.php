@@ -4,6 +4,7 @@ namespace App\Livewire;
 
 use App\Models\Booking;
 use App\Mail\AdminBookingNotification;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Mail;
 use Livewire\Component;
 use Illuminate\Support\Facades\Log;
@@ -17,6 +18,9 @@ class BookingWizard extends Component
     public $package = null;
     public $totalSteps = 11; // Total steps including contact info and confirmation
     
+    // reCAPTCHA
+    public $recaptchaToken = '';
+
     // Form submission state
     public $isSubmitting = false;
     public $isSubmitted = false;
@@ -294,9 +298,27 @@ class BookingWizard extends Component
             return;
         }
         
+        // Verify reCAPTCHA
+        if (empty($this->recaptchaToken)) {
+            $this->submissionError = 'Please complete the reCAPTCHA verification.';
+            return;
+        }
+
+        $recaptchaResponse = Http::asForm()->post('https://www.google.com/recaptcha/api/siteverify', [
+            'secret' => config('services.recaptcha.secret_key'),
+            'response' => $this->recaptchaToken,
+            'remoteip' => request()->ip(),
+        ]);
+
+        if (!$recaptchaResponse->json('success')) {
+            $this->submissionError = 'reCAPTCHA verification failed. Please try again.';
+            $this->recaptchaToken = '';
+            return;
+        }
+
         $this->isSubmitting = true;
         $this->submissionError = null;
-        
+
         Log::info('Starting booking submission', [
             'email' => $this->email,
             'destination' => $this->selectedDestination,

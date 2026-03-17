@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'Crowned wild africa') }}</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/image-used/favicon.ico') }}">
+    <title>{{ config('app.name', 'Majestic Tanzania Safaris') }}</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/Majestic_Tanzania_safari_logo.png') }}">
 
    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,30 +16,31 @@
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Scripts -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @livewireStyles
     @stack('styles')
     <style>
        :root {
         --background: 0 0% 100%;
-        --foreground: 222.2 84% 4.9%;
+        --foreground: 24 10% 10%;
         --card: 0 0% 100%;
-        --card-foreground: 222.2 84% 4.9%;
+        --card-foreground: 24 10% 10%;
         --popover: 0 0% 100%;
-        --popover-foreground: 222.2 84% 4.9%;
-        --primary: 221.2 83.2% 53.3%;
-        --primary-foreground: 210 40% 98%;
-        --secondary: 210 40% 96.1%;
-        --secondary-foreground: 222.2 47.4% 11.2%;
-        --muted: 210 40% 96.1%;
-        --muted-foreground: 215.4 16.3% 46.9%;
-        --accent: 210 40% 96.1%;
-        --accent-foreground: 222.2 47.4% 11.2%;
+        --popover-foreground: 24 10% 10%;
+        --primary: 30 90% 50%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 36 100% 50%;
+        --secondary-foreground: 24 10% 10%;
+        --muted: 35 30% 94%;
+        --muted-foreground: 24 10% 40%;
+        --accent: 12 80% 45%;
+        --accent-foreground: 0 0% 100%;
         --destructive: 0 84.2% 60.2%;
-        --destructive-foreground: 210 40% 98%;
-        --border: 214.3 31.8% 91.4%;
-        --input: 214.3 31.8% 91.4%;
-        --ring: 221.2 83.2% 53.3%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 30 20% 88%;
+        --input: 30 20% 88%;
+        --ring: 30 90% 50%;
         --radius: 0.5rem;
     }
     

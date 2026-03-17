@@ -65,3 +65,7 @@ Route::get('/special-offers', function () {
 Route::get('/home', function () {
     return redirect('/');
 })->name('home');
+
+// Blog Routes
+Route::get('/blog', [\App\Http\Controllers\BlogController::class, 'index'])->name('blog.index');
+Route::get('/blog/{post:slug}', [\App\Http\Controllers\BlogController::class, 'show'])->name('blog.show');

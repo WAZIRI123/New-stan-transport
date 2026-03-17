@@ -490,6 +490,23 @@
                             <p><strong>Country:</strong> {{ $country }}</p>
                         </div>
                     </div>
+
+                    <!-- reCAPTCHA -->
+                    <div class="mt-6 flex justify-center">
+                        <div class="g-recaptcha" data-sitekey="{{ config('services.recaptcha.site_key') }}" data-callback="onRecaptchaSuccess" data-expired-callback="onRecaptchaExpired"></div>
+                    </div>
+                    @if($submissionError && str_contains($submissionError, 'reCAPTCHA'))
+                        <p class="text-red-500 text-sm text-center mt-2">{{ $submissionError }}</p>
+                    @endif
+
+                    <script>
+                        function onRecaptchaSuccess(token) {
+                            @this.set('recaptchaToken', token);
+                        }
+                        function onRecaptchaExpired() {
+                            @this.set('recaptchaToken', '');
+                        }
+                    </script>
                 </div>
             @endif
 

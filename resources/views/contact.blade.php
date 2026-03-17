@@ -36,7 +36,7 @@
                                 </div>
                                 <div class="ml-4">
                                     <h3 class="text-xl font-semibold text-gray-800 mb-2">Call Us</h3>
-                                    <p class="text-gray-700 text-base">+255 780 986 288</p>
+                                    <p class="text-gray-700 text-base">+255 683 401 243 / +255 755 899 619</p>
                                 </div>
                             </div>
                             
@@ -46,8 +46,8 @@
                                 </div>
                                 <div class="ml-4">
                                     <h3 class="text-xl font-semibold text-gray-800 mb-2">Email Us</h3>
-                                    <p class="text-gray-700 text-base">info@crownedwildafrica.com</p>
-                                    <p class="text-gray-700 text-base">safari@crownedwildafrica.com </p>
+                                    <p class="text-gray-700 text-base">info@majestictanzaniasafaris.co.tz</p>
+                                    <p class="text-gray-700 text-base">safari@majestictanzaniasafaris.co.tz </p>
                                 </div>
                             </div>
                             
@@ -154,7 +154,11 @@
                             </div>
                             
                             <div class="pt-2">
-                                <button type="submit" 
+                                <div class="g-recaptcha mb-4" data-sitekey="{{ config('services.recaptcha.site_key') }}"></div>
+                                @error('g-recaptcha-response')
+                                    <p class="mt-1 mb-2 text-sm text-red-600">{{ $message }}</p>
+                                @enderror
+                                <button type="submit"
                                     class="w-full bg-amber-600 text-white font-semibold py-3 px-6 rounded-md hover:bg-amber-600 transition duration-300">
                                     Send Message
                                 </button>

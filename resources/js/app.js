@@ -51,20 +51,6 @@ if (!window.safariBookingReviewsLoaded) {
     window.safariBookingReviewsLoaded = true;
 }
 
-    if (!window.Tawk_API) {
-        if (!document.querySelector('script[src*="tawk.to"]')) {
-            const tawkScript = document.createElement('script');
-            //add wire:ignore 
-            tawkScript.setAttribute('wire:ignore', true);
-            tawkScript.type = 'text/javascript';
-            tawkScript.async = true;
-            tawkScript.src = 'https://embed.tawk.to/68a9d6b64ebc491927e0fe29/1j3bmtep5';
-            tawkScript.charset = 'UTF-8';
-            tawkScript.setAttribute('crossorigin', '*');
-            document.head.appendChild(tawkScript);
-        }
-    }
-
 }
 
 document.addEventListener('DOMContentLoaded', function() {
